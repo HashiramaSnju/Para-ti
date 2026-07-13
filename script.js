@@ -1,9 +1,9 @@
 document.addEventListener('DOMContentLoaded', () => {
     // --- CONFIGURACIÓN DE CONTACTO ---
     // Reemplaza con tu número de teléfono de WhatsApp (incluyendo código de país, ej. 521234567890 para México)
-    const MI_TELEFONO = "529933440942";
+    const MI_TELEFONO = "51968125701";
     // Reemplaza con tu dirección de correo electrónico de Gmail o destino
-    const MI_CORREO = "saul.georgana14@gmail.com";
+    const MI_CORREO = "1506927@esan.edu.pe";
 
     // State management
     const appState = {
