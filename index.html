@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres Salir Conmigo? 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit for body, Playfair Display for headers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- STEP 1: PROPUESTA -->
+        <section id="step-proposal" class="step-section active">
+            <h1 class="title">¿Quieres Salir Conmigo? 💖</h1>
+            <div class="illustration-container">
+                <img src="invitation.png" alt="Propuesta de Cita" class="illustration bounce-animation">
+            </div>
+            <div class="button-group" id="proposal-buttons">
+                <button id="btn-yes" class="btn btn-primary">¡Sí! 😍</button>
+                <button id="btn-no" class="btn btn-secondary">NO 😢</button>
+            </div>
+            <!-- Alert message for 3rd click on NO -->
+            <div id="no-alert" class="sweet-alert hidden">
+                <div class="alert-content">
+                    <p>Sabía que dirías que sí... 😉<br><strong>¡Gracias por aceptar salir conmigo!</strong></p>
+                    <button id="btn-alert-ok" class="btn btn-primary">Continuar 💕</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- STEP 2: CALENDARIO -->
+        <section id="step-calendar" class="step-section">
+            <h1 class="title">¿Cuándo estás libre para salir? 📅🐾</h1>
+            <p class="subtitle">Elige un día</p>
+            
+            <div class="calendar-card">
+                <div class="calendar-header">
+                    <button id="prev-month" class="cal-nav-btn">&lt;</button>
+                    <span id="calendar-month-year" class="month-title">Julio 2026</span>
+                    <button id="next-month" class="cal-nav-btn">&gt;</button>
+                </div>
+                <div class="calendar-weekdays">
+                    <div>Do</div><div>Lu</div><div>Ma</div><div>Mi</div><div>Ju</div><div>Vi</div><div>Sá</div>
+                </div>
+                <div id="calendar-days" class="calendar-days">
+                    <!-- Days will be rendered dynamically by JavaScript -->
+                </div>
+            </div>
+
+            <h2 class="section-title">¿A qué hora? ⏰</h2>
+            <div class="time-grid" id="time-selector">
+                <!-- Afternoon/evening hours will be populated dynamically -->
+            </div>
+
+            <button id="btn-set-date" class="btn btn-primary btn-block disabled" disabled>Fijar fecha ❤️</button>
+        </section>
+
+        <!-- STEP 3: MENÚ -->
+        <section id="step-food" class="step-section">
+            <h1 class="title">¿Qué podemos comer? 🍽️✨</h1>
+            <p class="subtitle">Selecciona tus antojos favoritos</p>
+            
+            <div class="menu-grid">
+                <div class="menu-card" data-food="Pizza">
+                    <span class="menu-emoji">🍕</span>
+                    <span class="menu-name">Pizza</span>
+                </div>
+                <div class="menu-card" data-food="Sushi">
+                    <span class="menu-emoji">🍣</span>
+                    <span class="menu-name">Sushi</span>
+                </div>
+                <div class="menu-card" data-food="Hamburguesa">
+                    <span class="menu-emoji">🍔</span>
+                    <span class="menu-name">Hamburguesa</span>
+                </div>
+                <div class="menu-card" data-food="Pasta">
+                    <span class="menu-emoji">🍝</span>
+                    <span class="menu-name">Pasta</span>
+                </div>
+                <div class="menu-card" data-food="Tacos">
+                    <span class="menu-emoji">🌮</span>
+                    <span class="menu-name">Tacos</span>
+                </div>
+                <div class="menu-card" data-food="Ramen">
+                    <span class="menu-emoji">🍜</span>
+                    <span class="menu-name">Ramen</span>
+                </div>
+            </div>
+
+            <button id="btn-set-food" class="btn btn-primary btn-block disabled" disabled>Siguiente 💕</button>
+        </section>
+
+        <!-- STEP 4: CONFIRMACIÓN -->
+        <section id="step-confirmation" class="step-section">
+            <h1 class="title">¡YAY! Cita Agendada 🎉💞</h1>
+            <div class="illustration-container">
+                <img src="success.png" alt="Cita Confirmada" class="illustration pulse-animation">
+            </div>
+
+            <div class="summary-card">
+                <div class="summary-item">
+                    <span class="summary-icon">📅</span>
+                    <span class="summary-text" id="summary-date">Sábado, 11 de Julio</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-icon">⏰</span>
+                    <span class="summary-text" id="summary-time">8:00 PM</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-icon">🍽️</span>
+                    <span class="summary-text" id="summary-food">Pasta</span>
+                </div>
+            </div>
+
+            <div class="footer-messages">
+                <p class="love-message">¡No puedo esperar a salir contigo! 🌹✨</p>
+                <p class="engineer-joke">Normalmente las personas se mandan msj, pero sales con un Ingeniero que puede programar una pagina web para salir contigo</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
